@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@latest/font/bootstrap-icons.css">
+  <script src="script.js"></script>
+  <title>SkyCast</title>
+</head>
+
+<body class="bg-secondary">
+  <nav
+    class="nav container-fluid d-flex align-content-between justify-content-between p-4 px-5 shadow border border-4 border-warning-subtle">
+    <div class="">
+      <span class="bi  fs-5 fw-bolder bi fs-2 text-bg-warning p-2 rounded-2 ">SkyCast</span>
+    </div>
+    <div>
+      <span class="bi "></span>
+      <button class="btn btn-primary">Sign in</button>
+    </div>
+  </nav>
+  <div class="d-flex w-100 justify-content-center">
+    <div
+      class="d-flex justify-content-center w-75 bg-danger-subtle mt-3 rounded-3 d-flex align-content-center justify-content-center">
+      <div class="w-50 d-flex flex-column gap-3 m-5">
+        <h2 class="text-center fw-bold text-li">WeatherForecast</h2>
+        <h6 class="text-center text-secondary">Check the weather in your city</h6>
+        <div class="input-group">
+          <input type="text" name="" id="city" class="form-control text-warning fw-bolder">
+          <button class="btn btn-primary" onclick="GiveTempreture()">Search</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="m-3 px-3 d-flex">
+    <h4 id="cityName" class="text-light"></h4>
+    <h4 id="countryName" class="text-light"></h4>
+    <p id="dateTime"></p>
+    <hr>
+  </div>
+  <div class="container-fluid ">
+    <div class="row  gap-2 d-flex justify-content-center m-2">
+      <div style="height: 130px;" class="card   col-sm-3 bg-primary">
+        <div>
+
+          <span  class="text-light fw-bolder fs-4">Live Tempreture</span>
+        </div>
+        <div class="card-body">
+          <div id="temp"></div>
+        </div>
+
+      </div>
+      <div style="height: 130px;" class="card  col-sm-2 bg-success-subtle">
+        <div class="">
+          <span class="bi "></span>
+          <span class="text-secondary fw-bolder fs-6">Humidity</span>
+        </div>
+        <div class="card-body" id="humidity"></div>
+      </div>
+      <div style="height: 130px;" class="card  col-sm-2 bg-success-subtle">
+        <div>
+          <span class="bi "></span>
+          <span class="text-secondary fw-bolder fs-6">Winds</span>
+        </div>
+        <div class="card-body" id="wind"></div>
+      </div>
+      <div style="height: 130px;" class="card  col-sm-2 bg-success-subtle">
+        <div>
+          <span class="bi "></span>
+          <span class="text-secondary fw-bolder fs-6">Clouds</span>
+        </div>
+        <div class="card-body" id="cloud"></div>
+      </div>
+      <div style="height: 130px;" class="card  col-sm-2 bg-success-subtle ">
+        <div class="">
+          <span class="bi "></span>
+          <span class="text-secondary fw-bolder fs-6">Visiblity</span>
+        </div>
+        <div class="card-body" id="visibility"></div>
+
+
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
